@@ -24,7 +24,7 @@ canvas{display:block}
 #menu div,#fim div{margin:auto;background:var(--painel);border-radius:14px;padding:20px;max-width:320px;text-align:center;line-height:1.45}
 button{font:700 17px system-ui;padding:12px 30px;border:0;border-radius:8px;background:var(--ui);color:#000}
 </style>
-<div class="hud" id="breu" style="inset:0;opacity:0;transition:opacity .4s;background:radial-gradient(circle,transparent 25%,rgba(40,0,70,.55) 60%,#000 100%)"></div><div class="hud" id="frio" style="inset:0;opacity:0;background:rgba(140,215,255,.35);box-shadow:inset 0 0 90px 40px #dff6ff"></div><div class="hud" id="flash"></div><div class="hud" id="melado" style="inset:0;opacity:0;background:radial-gradient(circle at 40% 45%,rgba(255,190,0,.9) 0 12%,rgba(255,255,255,.75) 13% 28%,transparent 40%)"></div><div class="hud" id="mira"></div><div class="hud" id="rede">Modo sozinho</div><div class="hud" id="chefes"></div><div class="hud" id="miss" style="left:16px;right:90px;top:34px;color:#fff3b0"></div><div class="hud" id="vida" style="right:16px;top:34px"></div><button id="beijar" style="position:fixed;right:12px;top:144px;display:none;padding:8px 12px;font-size:14px">💋 Beijar</button><button id="dancar" style="position:fixed;right:12px;top:188px;display:none;padding:8px 12px;font-size:14px">🕺 Jamal</button><button id="duelo" style="position:fixed;right:12px;top:100px;display:none;padding:8px 12px;font-size:14px">⚔ Duelo: não</button><div class="hud" id="fala"></div>
+<div class="hud" id="breu" style="inset:0;opacity:0;transition:opacity .4s;background:radial-gradient(circle,transparent 25%,rgba(40,0,70,.55) 60%,#000 100%)"></div><div class="hud" id="frio" style="inset:0;opacity:0;background:rgba(140,215,255,.35);box-shadow:inset 0 0 90px 40px #dff6ff"></div><div class="hud" id="flash"></div><div class="hud" id="melado" style="inset:0;opacity:0;background:radial-gradient(circle at 40% 45%,rgba(255,190,0,.9) 0 12%,rgba(255,255,255,.75) 13% 28%,transparent 40%)"></div><div class="hud" id="mira"></div><div class="hud" id="rede">Modo sozinho</div><div class="hud" id="chefes"></div><div class="hud" id="miss" style="left:16px;right:90px;top:34px;color:#fff3b0"></div><div class="hud" id="vida" style="right:16px;top:34px"></div><button id="beijar" style="position:fixed;right:12px;top:144px;display:none;padding:8px 12px;font-size:14px">💋 Beijar</button><button id="dancar" style="position:fixed;right:12px;top:188px;display:none;padding:8px 12px;font-size:14px">🕺 Jamal</button><button id="kame" style="position:fixed;left:12px;display:none;padding:8px 12px;font-size:14px;top:190px;background:#55d8ff">🔵 Kame</button><button id="ver" style="position:fixed;left:12px;display:none;padding:8px 12px;font-size:14px;top:234px">👁 3ª pessoa</button><button id="duelo" style="position:fixed;right:12px;top:100px;display:none;padding:8px 12px;font-size:14px">⚔ Duelo: não</button><div class="hud" id="fala"></div>
 <div id="joy"><div id="pino"></div></div>
 <button class="acao" id="p2" style="bottom:266px;border-color:#b77bff">Eclipse</button>
 <button class="acao" id="p1" style="bottom:188px;border-color:#b77bff">Mãos da Sombra</button>
@@ -35,6 +35,7 @@ button{font:700 17px system-ui;padding:12px 30px;border:0;border-radius:8px;back
 <h2 style="margin:0 0 8px">O Casamento da Thamy</h2>
 <p>Hoje a dragão <b>Thamy</b> quer se casar com o <b>Gabriel</b>. Cumpram 5 missões (sigam os feixes de luz) e vençam a noiva que solta fogo!</p>
 <p><b>💋 Beijar</b> (B) perto de um amigo. <b>🕺 Jamal</b> (G) para dançar.</p>
+<p><b>🔵 Kame</b> (K) solta um raio gigante. <b>👁</b> (V) troca para terceira pessoa.</p>
 <p>Ligue o <b>⚔ Duelo</b> para lutar contra os amigos (os dois precisam ligar).</p>
 <p><b>PC:</b> WASD, mouse, clique ou F bate, E monta.</p>
 <p style="color:#c9a0ff"><b>Poderes das trevas</b> (personagem de boné): <b>Q</b> Mãos da Sombra prende e machuca a Thamy. <b>R</b> Eclipse esconde você e cada golpe tira 3.</p>
@@ -44,10 +45,10 @@ button{font:700 17px system-ui;padding:12px 30px;border:0;border-radius:8px;back
 <p><b>Escolha seu personagem</b></p><p id="escolha" style="display:flex;gap:8px;justify-content:center"></p>
 <button id="criar">Criar sala</button>
 <p><input id="codigo" inputmode="numeric" maxlength="5" placeholder="Código" style="font:700 18px system-ui;width:100px;padding:10px;text-align:center;user-select:text;-webkit-user-select:text"> <button id="entrar">Entrar</button></p>
-<p id="status" style="font-weight:700">Versão 15</p>
+<p id="status" style="font-weight:700">Versão 16</p>
 <button id="jogar">Jogar sozinho</button>
 </div></div>
-<div id="fim"><div><h2>Você zerou o jogo!</h2><p>O casamento foi cancelado e o Gabriel está livre!</p><button id="denovo">Jogar de novo</button></div></div>
+<div id="fim"><div><h2>Você zerou o jogo!</h2><p>Toddy mandou a Thamy para as sombras e salvou todo mundo!</p><button id="denovo">Jogar de novo</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
 <script>
@@ -140,7 +141,7 @@ function gritar(){
 const voando=[];
 let melado=0;
 function jogar(c){
-  const de=new THREE.Vector3(c.x+Math.sin(c.ang)*1.3,3.4,c.z+Math.cos(c.ang)*1.3);
+  const de=new THREE.Vector3(c.x+Math.sin(c.ang)*1.3,c.y||3.4,c.z+Math.cos(c.ang)*1.3);
   for(let i=0;i<9;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.3,8,6),new THREE.MeshBasicMaterial({color:[0xffe14a,0xff8a1a,0xe8351a][i%3],transparent:true,opacity:.9}));cena.add(m);m.visible=false;
     const para=new THREE.Vector3(c.tx+(i%3-1)*1.3,.8,c.tz+((i/3|0)-1)*1.1);
     voando.push({m,de,para,t:-i*.06,dur:Math.max(.45,de.distanceTo(para)/14)})}
@@ -652,6 +653,9 @@ function desenharOutros(lista){
     }
     sombrear(o,pi===SOMBRIO&&q.oculto===1);
     if(q.dan===1){passinho(o.g,performance.now()/1000);o.dancou=true}else if(o.dancou){parar(o.g);o.dancou=false}
+    const km=q.kame;
+    if(o.kameN===undefined)o.kameN=km?km.n:0;
+    if(km&&km.n!==o.kameN&&['x','z','y','yaw','pitch'].every(v=>num(km[v]))){o.kameN=km.n;soltarKame(km,false)}
     const bj=q.beijo;
     if(o.beijoN===undefined)o.beijoN=bj?bj.n:0;
     if(bj&&num(bj.n)&&bj.n!==o.beijoN){o.beijoN=bj.n;const euId=sala.peers().find(v=>v.sameTab);if(euId&&bj.alvo===euId.peer){amor((eu.x+q.x)/2,(eu.z+q.z)/2);falar('Você ganhou um beijo! 💋')}}
@@ -725,7 +729,7 @@ function atualizar(dt){
     poderesNovos.length=0;
     const snap=chefe.presence.chefes;
     if(Array.isArray(snap)&&snap!==ultimoSnap&&snap.length===1&&snap.every(c=>c&&['x','z','ang','hp','ataque','n','dor','tx','tz','tipo','preso','gelo'].every(k=>num(c[k])))){
-      ultimoSnap=snap;chefes=snap.map(c=>({...c}));const q=chefe.presence.mi;if(q&&num(q.e)&&num(q.n)&&Array.isArray(q.f))mi={e:q.e,n:q.n,f:[...q.f]};rodada=chefe.presence.rodada|0;
+      ultimoSnap=snap;tf=num(chefe.presence.tf)?chefe.presence.tf:0;chefes=snap.map(c=>({...c}));const q=chefe.presence.mi;if(q&&num(q.e)&&num(q.n)&&Array.isArray(q.f))mi={e:q.e,n:q.n,f:[...q.f]};rodada=chefe.presence.rodada|0;
     }
   }
 
@@ -736,13 +740,16 @@ function atualizar(dt){
     antesHp[i]=c.hp;
     animarMaos(c);
   });
+  if(chefes[0].hp>0)tf=0;else if(souChefe)tf+=dt;
+  if(tf>13&&tf<22&&(fogoAr-=dt)<0){fogoAr=1.4;const p=thamy.g.position;jogar({x:p.x,z:p.z,y:p.y+3,ang:thamy.g.rotation.y,tx:eu.x,tz:eu.z})}
+  atualizarKame(dt,souChefe);
   protegido-=dt;mostrarMissoes();
   atualizarFogo(dt,souChefe);
   atualizarGelo(dt,souChefe);
   atualizarArmas(dt,souChefe);
   minhasChamas.visible=voo>0;if(voo>0){minhasChamas.position.set(eu.x,altura,eu.z);tremer(minhasChamas,0)}
   $('chefes').innerHTML=mi.e>=MISSOES.length?chefes.map((c,i)=>c.hp>0?`${defs[i].nome}<div class="barra"><i style="width:${100*c.hp/defs[i].hp}%"></i></div>`:'').join(''):'';
-  const venceu=chefes.every(c=>c.hp<=0);
+  const venceu=chefes[0].hp<=0&&tf>37;
   if(venceu!==ganhou){ganhou=venceu;$('fim').style.display=venceu?'flex':'none';if(venceu&&document.exitPointerLock)document.exitPointerLock()}
 
   if(montado){const v=meusVeiculos()[veic];v.x=eu.x;v.z=eu.z;v.ang=yaw+Math.PI}
@@ -753,12 +760,12 @@ function atualizar(dt){
   minhaArma.position.set(.28-chicote*.28,-.26+chicote*.12,-.45-chicote*.5);
   minhaArma.rotation.set(.35-chicote*.45,chicote*.5,0);ondular(minhaArma,chicote);outros.forEach(o=>o.arma&&ondular(o.arma,0));moverProjeteis(dt);
   $('melado').style.opacity=melado=Math.max(0,melado-dt*.6);
-  if(sala)sala.presence({j:1,p:meuP,t:entrei,x:eu.x,z:eu.z,yaw,m:montado&&!veic?1:0,v:montado?veic:0,cx:carro.x,cz:carro.z,ca:carro.ang,kx:moto.x,kz:moto.z,ka:moto.ang,bala,hx:cavalo.x,hz:cavalo.z,ha:cavalo.ang,golpe,poder,tiro,alt:altura,voa:voo>0?1:0,rajada,torn,bebe:bebendo>0?1:0,oculto:eclipse>0?1:0,pv:duelo?1:0,dan:danca>0?1:0,beijo,mi:souChefe?mi:null,rodada,chefes:souChefe?chefes.map(c=>({...c})):null}).catch(()=>{});
+  if(sala)sala.presence({j:1,p:meuP,t:entrei,x:eu.x,z:eu.z,yaw,m:montado&&!veic?1:0,v:montado?veic:0,cx:carro.x,cz:carro.z,ca:carro.ang,kx:moto.x,kz:moto.z,ka:moto.ang,bala,hx:cavalo.x,hz:cavalo.z,ha:cavalo.ang,golpe,poder,tiro,alt:altura,voa:voo>0?1:0,rajada,torn,bebe:bebendo>0?1:0,oculto:eclipse>0?1:0,pv:duelo?1:0,dan:danca>0?1:0,kame,tf,beijo,mi:souChefe?mi:null,rodada,chefes:souChefe?chefes.map(c=>({...c})):null}).catch(()=>{});
 }
 
 $('duelo').onclick=()=>{duelo=!duelo;$('duelo').textContent='⚔ Duelo: '+(duelo?'SIM':'não')};
 $('jogar').onclick=()=>{
-  $('duelo').style.display=$('beijar').style.display=$('dancar').style.display='block';yaw=Math.PI;
+  $('duelo').style.display=$('beijar').style.display=$('dancar').style.display=$('kame').style.display=$('ver').style.display='block';yaw=Math.PI;
   $('menu').style.display='none';jogando=true;entrei=dono?1:Date.now();
   if(!dono&&salaCodigo){cavalo.x=-3;eu.x=-1}
   document.querySelectorAll('.acao').forEach(b=>b.style.display='block');
@@ -871,16 +878,87 @@ let meuBoneco=null;
 function extras(dt){
   esperaBeijo-=dt;danca=Math.max(0,danca-dt);
   for(let i=coracoes.length-1;i>=0;i--){const c=coracoes[i];c.t-=dt;c.sp.position.y+=dt*.8;if(c.t<=0){cena.remove(c.sp);coracoes.splice(i,1)}}
-  if(danca>0){
-    if(!meuBoneco||meuBoneco.p!==meuP){meuBoneco=criarPersonagem(meuP);meuBoneco.p=meuP}
-    meuBoneco.g.visible=true;meuBoneco.g.position.set(eu.x,0,eu.z);meuBoneco.g.rotation.y=yaw;passinho(meuBoneco.g,performance.now()/1000);
-    cam.position.set(eu.x+Math.sin(yaw)*3.5,2.4,eu.z+Math.cos(yaw)*3.5);cam.rotation.set(-.22,yaw,0);
+  const tres=terceira||danca>0;cam.visible=!tres;
+  if(tres){
+    if(!meuBoneco||meuBoneco.p!==meuP){if(meuBoneco)cena.remove(meuBoneco.g);meuBoneco=criarPersonagem(meuP);meuBoneco.p=meuP}
+    const g=meuBoneco.g;g.visible=true;
+    if(danca>0){passinho(g,performance.now()/1000)}else{parar(g);g.position.y=montado?.75:altura;meuBoneco.braco.rotation.x=tempoGolpe<.3?-2.6+tempoGolpe*6:0}
+    g.position.x=eu.x;g.position.z=eu.z;g.rotation.y=yaw+Math.PI;
+    cam.position.set(eu.x+Math.sin(yaw)*4.5,3+altura-pitch*2.5,eu.z+Math.cos(yaw)*4.5);
   }else if(meuBoneco)meuBoneco.g.visible=false;
-  minhaArma.visible=danca<=0;
+  if(chefes[0].hp<=0&&(tf<9||tf>21)){cam.visible=false;cam.position.set(0,6,24);cam.rotation.set(-.12,Math.PI,0);if(meuBoneco)meuBoneco.g.visible=false}
 }
 $('beijar').onclick=beijar;
 $('dancar').onclick=()=>{if(jogando&&!montado&&voo<=0){danca=6;falar('Passinho do Jamal! 🕺')}};
 addEventListener('keydown',e=>{if(e.code==='KeyB')beijar();if(e.code==='KeyG')$('dancar').onclick()});
+
+let tf=0,terceira=false,fala_i=0,fogoAr=0,kame={n:0},esperaKame=0;
+const M3=(w,c,o=1)=>new THREE.Mesh(w,new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:o,depthWrite:o>=1}));
+const lim=v=>Math.max(0,Math.min(1,v));
+// ---- final
+const coco=new THREE.Group();cena.add(coco);coco.position.set(4.5,0,39);
+[1.9,1.55,1.2,.85,.5].forEach((r,i)=>{const t=new THREE.Mesh(new THREE.TorusGeometry(r*.75,r*.42,10,20),mat(i%2?0x6b3f1d:0x5a3216));t.rotation.x=Math.PI/2;t.position.y=.6+i*.75;coco.add(t)});
+bola(.35,0x6b3f1d,.1,4.4,0,coco);coco.visible=false;
+const poca=M3(new THREE.CircleGeometry(1,40),0x0a0012);poca.rotation.x=-Math.PI/2;poca.position.set(1,.12,37);cena.add(poca);
+const garras=[...Array(14)].map(()=>[...Array(10)].map((_,i)=>{const m=M3(new THREE.SphereGeometry(.55-i*.04,8,6),i%3?0x12001f:0x6a1fb0,.92);cena.add(m);return m}));
+const toddy=criarPersonagem(3);toddy.g.position.set(-4,0,33);toddy.g.rotation.y=Math.PI;toddy.falar=criarBalao(toddy.g,3.2);
+const FALAS=[[.2,'Thamy: "Se não casa comigo, vai pra minha barriga!"',1.6],[5,'Thamy: "Ai... minha barriga!"',1.6],[7.8,'Gabriel: "Tô vivo! Mas que NOJO!"',1.3],[11,'Thamy: "Agora vão queimar lá do céu!"',1.6],
+ [22,'Toddy: "Chega, Thamy! Eu vou salvar todos vocês!"',.6],[26.5,'Toddy: "Eu amo vocês!"',.6],[30,'Toddy: "Volte para as sombras!"',.5],[34,'Thamy: "NÃÃÃÃO!"',1.8]];
+function cenaFinal(agora){
+  const fim=chefes[0].hp<=0,T=tf;
+  if(!fim)fala_i=0;
+  while(fim&&fala_i<FALAS.length&&T>=FALAS[fala_i][0]){const [t,txt,tom]=FALAS[fala_i++];if(T-t<2){falar(txt);tempoFala=4;
+    try{const u=new SpeechSynthesisUtterance(txt.split('"')[1]);u.lang='pt-BR';u.pitch=tom;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}}
+  coco.visible=fim&&T>5.5;coco.scale.setScalar(.05+lim((T-5.5)/2));
+  const k=fim?lim((T-22)/13):0;
+  toddy.g.visible=fim&&T>21;poca.visible=k>0;poca.scale.setScalar(.1+lim(k*3)*8);
+  toddy.g.children.filter(c=>c.isGroup).slice(2).forEach((b,i)=>b.rotation.z=(i?1:-1)*2.5);
+  toddy.falar(T<26.5?'Vou salvar todos!':'Eu amo vocês!');
+  ceu.material.color.setScalar(1-.75*lim(k*3));
+  thamy.g.scale.setScalar(1);thamy.asas.forEach(p=>p.scale.setScalar(1));
+  garras.forEach(g=>g.forEach(m=>m.visible=false));
+  if(!fim)return;
+  thamy.falar('');gabriel.falar(T<3?'SOCORRO!':T>7.5?'Que nojo!':'');
+  // engolir e sair
+  const g=gabriel.g,eng=lim((T-1.5)/2);
+  if(T<7){g.position.set(-.8+.9*eng,3.2*eng,39);g.scale.setScalar(1-eng*.95);g.visible=eng<1}
+  else{const s=lim((T-7)/1);g.visible=true;g.scale.setScalar(s);g.position.set(4.5-7*s,Math.sin(s*Math.PI)*3,39-3*s)}
+  // Thamy
+  const t=thamy.g,ang=T*.6,ar=[Math.sin(ang)*11,9+Math.sin(T*2),30+Math.cos(ang)*11];
+  thamy.asas.forEach((p,i)=>{p.scale.setScalar(1+lim((T-8)/2)*2.5);p.rotation.y=Math.sin(agora/110)*.7*(i?1:-1)});
+  t.visible=k<1;
+  if(T<8){t.position.set(1.1,T>4&&T<6.5?-.6+Math.sin(agora/30)*.08:0,39);t.rotation.y=-Math.PI/2;if(T>1.5&&T<4)t.scale.set(1.15,1.15,1.15)}
+  else if(T<22){const s=lim((T-10)/3);t.position.set(1.1+(ar[0]-1.1)*s,ar[1]*s,39+(ar[2]-39)*s);t.rotation.y=Math.atan2(eu.x-t.position.x,eu.z-t.position.z)}
+  else{const p=lim(k*1.8),d=lim((k-.55)/.45),a=22*.6;t.position.set(Math.sin(a)*11*(1-p)+p,9*(1-p)+2*p-d*6,(30+Math.cos(a)*11)*(1-p)+37*p);
+    t.rotation.y=Math.PI+k*9;t.rotation.z=Math.sin(agora/60)*.3;t.scale.setScalar(1-d*.9);
+    garras.forEach((g,n)=>{const q=n/14*Math.PI*2;g.forEach((m,i)=>{const f=i/9*lim(k*3)*(1-d),bx=1+Math.cos(q)*5,bz=37+Math.sin(q)*5,w=Math.sin(agora/150+n+i*.6)*.4;
+      m.visible=d<1;m.position.set(bx+(t.position.x-bx)*f+w,t.position.y*Math.sin(f*Math.PI/2),bz+(t.position.z-bz)*f+w)})})}
+  if(T<22)t.rotation.z=0;
+}
+// ---- kame
+const raios=[],crateras=[];
+function soltarKame(a,meu){
+  const g=new THREE.Group();cena.add(g);
+  const bolaK=M3(new THREE.SphereGeometry(.5,18,14),0xdff8ff),feixe=new THREE.Group();g.add(bolaK,feixe);
+  [[.3,0xffffff,1],[.65,0x55d8ff,.6],[1.05,0x1d6bff,.25]].forEach(([r,c,o])=>{const m=M3(new THREE.CylinderGeometry(r,r,30,16,1,true),c,o);m.material.blending=THREE.AdditiveBlending;m.rotation.x=Math.PI/2;m.position.z=-15;feixe.add(m)});
+  g.position.set(a.x-Math.sin(a.yaw)*1.2,a.y,a.z-Math.cos(a.yaw)*1.2);g.rotation.order='YXZ';g.rotation.set(a.pitch,a.yaw,0);
+  raios.push({g,bolaK,feixe,a,meu,t:0,foi:false});som(100,900,1,.25,'sawtooth');
+}
+function atualizarKame(dt,souChefe){
+  esperaKame-=dt;
+  for(let i=raios.length-1;i>=0;i--){const r=raios[i],a=r.a;r.t+=dt;r.feixe.visible=r.t>1;
+    r.bolaK.scale.setScalar(Math.min(1,r.t)*(1+Math.sin(r.t*40)*.15));r.feixe.scale.x=r.feixe.scale.y=1+Math.sin(r.t*60)*.12;
+    if(r.t>1&&!r.foi){r.foi=true;som(900,60,1.2,.4,'sawtooth');efeito=Math.max(efeito,.5);
+      for(let d=3;d<30;d+=2.6){const c=M3(new THREE.CircleGeometry(1+Math.random()*.6,9),0x2a1a0c);c.rotation.x=-Math.PI/2;c.position.set(a.x-Math.sin(a.yaw)*d,.13+d*.001,a.z-Math.cos(a.yaw)*d);cena.add(c);
+        const pedra=caixa(.5,.5,.5,0x6b4a2a,c.position.x+(Math.random()-.5)*2,.2,c.position.z+(Math.random()-.5)*2);pedra.rotation.set(d,d*2,0);crateras.push({c,pedra,t:12})}
+      chefes.forEach(c=>{const dx=c.x-a.x,dz=c.z-a.z,f=-Math.sin(a.yaw)*dx-Math.cos(a.yaw)*dz;if(souChefe&&c.hp>0&&f>0&&f<31&&Math.abs(Math.cos(a.yaw)*dx-Math.sin(a.yaw)*dz)<2.5){c.hp-=12;c.dor=.5}});
+      if(!r.meu&&a.pv&&duelo&&mira(a,.97,30))dano(40)}
+    if(r.t>2.3){cena.remove(r.g);raios.splice(i,1)}}
+  for(let i=crateras.length-1;i>=0;i--){const c=crateras[i];if((c.t-=dt)<0){cena.remove(c.c,c.pedra);crateras.splice(i,1)}}
+}
+$('kame').onclick=()=>{if(!jogando||esperaKame>0)return;esperaKame=9;kame={n:kame.n+1,x:eu.x,z:eu.z,y:1.3+altura,yaw,pitch,pv:duelo?1:0};soltarKame(kame,true);falar('KA... ME... HA... ME... HAAA!')};
+$('ver').onclick=()=>{terceira=!terceira};
+addEventListener('keydown',e=>{if(e.code==='KeyK')$('kame').onclick();if(e.code==='KeyV')$('ver').onclick()});
 
 function casamento(agora){
   const n=Math.floor(agora/3500)%3,c=chefes[0],luta=mi.e>=MISSOES.length,livre=c.hp<=0;
@@ -889,6 +967,8 @@ function casamento(agora){
   thamy.g.rotation.y=luta?c.ang:Math.PI;
   thamy.asas.forEach((p,i)=>p.rotation.y=Math.sin(agora/140)*.5*(i?1:-1));
   gabriel.g.position.set(-.8,livre?Math.abs(Math.sin(agora/150))*.5:0,39);gabriel.g.rotation.y=Math.PI;gabriel.braco.rotation.x=livre?-2.8:0;
+  if(livre){cenaFinal(agora);return}
+  gabriel.g.visible=true;gabriel.g.scale.setScalar(1);cenaFinal(agora);
   gabriel.falar(livre?'TÔ LIVRE! Obrigado!':['Me salvem!','Eu NÃO aceito!','Socorro!'][n]);
   thamy.falar(luta?'RAAAAWR! 🔥':['Aceita casar comigo?','Meu amorzinho!','Que dia lindo!'][n]);
 }
